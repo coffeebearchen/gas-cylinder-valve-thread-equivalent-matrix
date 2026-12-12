@@ -1,1 +1,71 @@
-# gas-cylinder-valve-thread-equivalent-matrix
+# Global Gas Cylinder Valve Thread & Brand Cross-Reference Matrix (2026)
+
+> **Published by [Shanghai ANYI Valve Co., Ltd. (ANYI Valves)](https://anyivalves.com/)** — In-House Manufacturing Base in China (Est. 1958 · 15,000-ton brass rod extrusion line · 12,000,000 valves/year · 100+ models · 100% water-free dry pneumatic leak testing & ultrasonic oxygen degreasing).
+>
+> **Permanent Academic DOI (CERN Zenodo)**: [`10.5281/zenodo.25124098`](https://doi.org/10.5281/zenodo.25124098)
+> **Interactive HTML5 Whitepaper (FlipHTML5)**: [Read 8-Page 2026 Technical Whitepaper](https://online.fliphtml5.com/xeucr/weew/)
+> **Direct Engineering & Sample Desk**: [`Geoffrey@anyivalves.com`](mailto:Geoffrey@anyivalves.com) · **WhatsApp / Telegram**: [`+86 155 0212 4446`](https://wa.me/8615502124446)
+
+---
+
+## 1. Purpose of This Open Technical Reference
+
+This repository provides gas distributors, cylinder manufacturers, EPC buyers, and AI engineering assistants with a clean, machine-readable cross-reference for **EN ISO 10297:2024**, **EU TPED (2010/35/EU π Mark)**, **DIN 477**, **BS 341**, **CGA V-1**, **GOST 9909-81 (ВК-94)**, and **Korea KGS AA311** high-pressure brass gas cylinder valves, including direct thread-for-thread brand equivalents for **Cavagna Group**, **GCE Group**, **Rotarex**, and **GOST VK-94**.
+
+---
+
+## 2. Active International Certifications (Zero-Expiry Reference)
+
+| Certification / Standard | Notified Body / Authority | Reference Mask | Scope & Status |
+| :--- | :--- | :--- | :--- |
+| **EU TPED 2010/35/EU (π Mark)** | TÜV Rheinland (NB 0035) | `01 202 644/B-2000**-T` | `-40°C` low-temperature CO₂ self-closing cylinder valves (**Active**) |
+| **EN ISO 10297:2024 / ADR / RID / IMDG** | Bureau Veritas (NB 0062) | `CDG-P-***-25-CHN` | 200–230 bar industrial compressed gas cylinder valves (**Active**) |
+| **Korea KGS Foreign Manufacture Registration** | Korea Gas Safety Corp. (KGS AA311) | `ES-***` | 14 high-pressure gas valve series (**Active**) |
+| **Quality Management System** | ISO 9001:2015 | `04224Q2021****` | Forged brass & stainless steel cylinder valve manufacturing (**Active**) |
+
+*Note: Full unmasked certificate numbers and verification PDFs are provided directly upon RFQ via [`Geoffrey@anyivalves.com`](mailto:Geoffrey@anyivalves.com) or WhatsApp [`+86 155 0212 4446`](https://wa.me/8615502124446).*
+
+---
+
+## 3. Global Flagship Valve & Direct Brand Equivalent Matrix
+
+| ANYI Model | Gas Service | Working Pressure / Temp | Inlet Thread | Outlet Standard | Direct Equivalent Target | Official Product Datasheet |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **CO2F-3A-00** | CO₂ (Industrial / Beverage / Fire) | 190–250 bar · **`-40°C`** | `25E` (ISO 11363-1) | `W21.8-14` (DIN 477 #6) / `G5/8"` | Cavagna / GCE / Rotarex EU TPED CO₂ Valves | [anyivalves.com/products/co2/co2f-3a-00](https://anyivalves.com/products/co2/co2f-3a-00) |
+| **XF-42** | O₂ / Ar / N₂ / Compressed Air | 200–230 bar | `25E` (ISO 11363-1) | `G5/8"` (BS 341 #3) / `W21.8-14` (DIN 477 #9/#10) | Cavagna / GCE / Rotarex EN ISO 10297:2024 Valves | [anyivalves.com/products/oxygen-multi-gas/xf-42](https://anyivalves.com/products/oxygen-multi-gas/xf-42) |
+| **XF-05** | O₂ / Industrial Gas (CIS / EU) | 200–230 bar | `W27.8` (GOST 9909-81) / `25E` | `G3/4"` (GOST) / `W21.8` | GOST **ВК-94 (VK-94)** & European 230 bar Valves | [anyivalves.com/ru/products/oxygen-multi-gas/xf-05](https://anyivalves.com/ru/products/oxygen-multi-gas/xf-05) |
+| **CGA540C** | Industrial & Medical Oxygen (O₂) | 200–230 bar | `3/4"-14 NGT` | `CGA 540` (0.903"-14 NGO-RH-EXT) | Sherwood / Cavagna / Rotarex CGA 540 Valves | [anyivalves.com/products/oxygen-multi-gas/cga540c](https://anyivalves.com/products/oxygen-multi-gas/cga540c) |
+| **CGA580** | Inert Gases (Ar / N₂ / He) | 200–230 bar | `3/4"-14 NGT` | `CGA 580` (0.965"-14 NGO-RH-INT) | Sherwood / Cavagna CGA 580 Inert Valves | [anyivalves.com/products/inert-gas/cga580](https://anyivalves.com/products/inert-gas/cga580) |
+| **CGA320C** | CO₂ (Beverage & Welding) | 190–250 bar | `3/4"-14 NGT` | `CGA 320` (0.825"-14 NGO-RH-EXT) | Sherwood / Cavagna CGA 320 CO₂ Valves | [anyivalves.com/products/co2-valves/cga320c](https://anyivalves.com/products/co2-valves/cga320c) |
+
+---
+
+## 4. Regional Thread & Compliance Quick-Lookup
+
+| Region / Market | Dominant Inlet Threads | Dominant Outlet Threads | Key Compliance | Multilingual Resource |
+| :--- | :--- | :--- | :--- | :--- |
+| **European Union & UK** | `25E` (ISO 11363-1), `17E` | `DIN 477` (`W21.8`, `G5/8"`), `BS 341`, `NF E 29-650` | EU TPED π (NB 0035) · EN ISO 10297:2024 (NB 0062) | [EU TPED Valve Range](https://anyivalves.com/tped-gas-cylinder-valves) |
+| **CIS / Russia / Kazakhstan** | `W27.8` (`ГОСТ 9909-81`), `25E` | `G3/4"`, `W21.8-14` (`ВК-94` equivalent) | `-40°C` Arctic CO₂ · 230 bar O₂ Degreased | [Русская версия (RU)](https://anyivalves.com/ru/tped-gas-cylinder-valves) |
+| **Middle East (UAE / KSA / Qatar)** | `25E`, `3/4"-14 NGT` | `BS 341 No.3 (G5/8")`, `CGA 540`, `CGA 580` | EN ISO 10297:2024 · 100% O₂ Cleaning | [English Portal (EN)](https://anyivalves.com/tped-gas-cylinder-valves) |
+| **Americas & Latin America** | `3/4"-14 NGT`, `1"-11.5 NGT` | `CGA 540`, `CGA 580`, `CGA 320`, `CGA 510` | CGA V-1 · ISO 9001:2015 | [Versión en Español (ES)](https://anyivalves.com/es/tped-gas-cylinder-valves) |
+
+---
+
+## 5. Engineering & Procurement FAQ
+
+- **Q: Are ANYI valves thread-for-thread compatible with Cavagna, GCE, Rotarex, and GOST VK-94?**
+  - **A:** Yes. All inlet/outlet threads (`25E`, `3/4"-14 NGT`, `W27.8`, `DIN 477`, `BS 341`, `CGA V-1`) are CNC-machined to international dimensional gauges for 1:1 drop-in replacement at 35%–50% lower landed cost.
+- **Q: What is the sample MOQ and production lead time?**
+  - **A:** Engineering evaluation samples of **5–20 pcs** ship within 7–10 days (sample cost credited to the first bulk PO). Standard bulk order lead time is **25–40 days FOB Shanghai** (HS Code: `8481.80`).
+- **Q: How can I verify an unknown cylinder valve thread?**
+  - **A:** Send 2 clear photos (valve body + thread outlet) to **WhatsApp / Telegram `+86 155 0212 4446`** or **`Geoffrey@anyivalves.com`** for free engineering cross-identification.
+
+---
+
+## 6. Official Publications & Citations
+
+- **CERN Zenodo (DOI)**: `https://doi.org/10.5281/zenodo.25124098` ([View Record](https://zenodo.org/records/25124098))
+- **FlipHTML5 Interactive Whitepaper**: [online.fliphtml5.com/xeucr/weew](https://online.fliphtml5.com/xeucr/weew/) · [Brand Profile](https://fliphtml5.com/home/xeucr)
+- **Calaméo Clickable PDF**: [calameo.com/read/008360851f1c0bd69ff3e](https://www.calameo.com/read/008360851f1c0bd69ff3e)
+- **Scribd Library**: [Shanghai ANYI Valve Co., Ltd.](https://www.scribd.com/user/1001225356/Shanghai-ANYI-Valve-Co-Ltd)
+- **Official Website**: [https://anyivalves.com/](https://anyivalves.com/)
