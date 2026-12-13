@@ -1,10 +1,13 @@
 # Global Gas Cylinder Valve Thread & Brand Cross-Reference Matrix (2026)
 
-> **Published by [Shanghai ANYI Valve Co., Ltd. (ANYI Valves)](https://anyivalves.com/)** — In-House Manufacturing Base in China (Est. 1958 · 15,000-ton brass rod extrusion line · 12,000,000 valves/year · 100+ models · 100% water-free dry pneumatic leak testing & ultrasonic oxygen degreasing).
+> **Published by [Shanghai ANYI Valve Co., Ltd. (ANYI Valves)](https://anyivalves.com/)** — Headquartered in Shanghai, China (No. 515, Yinxiang Road, Nanxiang Town, Jiading District, Shanghai 201802, China) · In-House Manufacturing Base in China (Est. 1958 · 15,000-ton brass rod extrusion line · 12,000,000 valves/year · 100+ models · 100% water-free dry pneumatic leak testing & 5-stage ultrasonic oxygen degreasing).
 >
-> **Permanent Academic DOI (CERN Zenodo)**: [`10.5281/zenodo.25124098`](https://doi.org/10.5281/zenodo.25124098)
-> **Interactive HTML5 Whitepaper (FlipHTML5)**: [Read 8-Page 2026 Technical Whitepaper](https://online.fliphtml5.com/xeucr/weew/)
-> **Direct Engineering & Sample Desk**: [`Geoffrey@anyivalves.com`](mailto:Geoffrey@anyivalves.com) · **WhatsApp / Telegram**: [`+86 155 0212 4446`](https://wa.me/8615502124446)
+> **CERN Zenodo Permanent Technical Whitepaper Series (3 Cross-Referenced DOIs)**:
+> - **Series No. 1 (EU TPED & EN ISO 10297:2024)**: [`10.5281/zenodo.25124098`](https://doi.org/10.5281/zenodo.25124098)
+> - **Series No. 2 (CGA 540/580/320/510 & 100% O₂ Degreasing)**: [`10.5281/zenodo.25129086`](https://doi.org/10.5281/zenodo.25129086)
+> - **Series No. 3 (GOST W27.8 / ВК-94 & -40°C Arctic RU/EN)**: [`10.5281/zenodo.25142665`](https://doi.org/10.5281/zenodo.25142665)
+>
+> **Direct Engineering & Sample Desk**: [`Geoffrey@anyivalves.com`](mailto:Geoffrey@anyivalves.com) · **WhatsApp / Telegram**: [`+86 155 0212 4446`](https://wa.me/8615502124446) ([Telegram CIS](https://t.me/+8615502124446))
 
 ---
 
@@ -33,10 +36,11 @@ This repository provides gas distributors, cylinder manufacturers, EPC buyers, a
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **CO2F-3A-00** | CO₂ (Industrial / Beverage / Fire) | 190–250 bar · **`-40°C`** | `25E` (ISO 11363-1) | `W21.8-14` (DIN 477 #6) / `G5/8"` | Cavagna / GCE / Rotarex EU TPED CO₂ Valves | [anyivalves.com/products/co2/co2f-3a-00](https://anyivalves.com/products/co2/co2f-3a-00) |
 | **XF-42** | O₂ / Ar / N₂ / Compressed Air | 200–230 bar | `25E` (ISO 11363-1) | `G5/8"` (BS 341 #3) / `W21.8-14` (DIN 477 #9/#10) | Cavagna / GCE / Rotarex EN ISO 10297:2024 Valves | [anyivalves.com/products/oxygen-multi-gas/xf-42](https://anyivalves.com/products/oxygen-multi-gas/xf-42) |
-| **XF-05** | O₂ / Industrial Gas (CIS / EU) | 200–230 bar | `W27.8` (GOST 9909-81) / `25E` | `G3/4"` (GOST) / `W21.8` | GOST **ВК-94 (VK-94)** & European 230 bar Valves | [anyivalves.com/ru/products/oxygen-multi-gas/xf-05](https://anyivalves.com/ru/products/oxygen-multi-gas/xf-05) |
-| **CGA540C** | Industrial & Medical Oxygen (O₂) | 200–230 bar | `3/4"-14 NGT` | `CGA 540` (0.903"-14 NGO-RH-EXT) | Sherwood / Cavagna / Rotarex CGA 540 Valves | [anyivalves.com/products/oxygen-multi-gas/cga540c](https://anyivalves.com/products/oxygen-multi-gas/cga540c) |
-| **CGA580** | Inert Gases (Ar / N₂ / He) | 200–230 bar | `3/4"-14 NGT` | `CGA 580` (0.965"-14 NGO-RH-INT) | Sherwood / Cavagna CGA 580 Inert Valves | [anyivalves.com/products/inert-gas/cga580](https://anyivalves.com/products/inert-gas/cga580) |
-| **CGA320C** | CO₂ (Beverage & Welding) | 190–250 bar | `3/4"-14 NGT` | `CGA 320` (0.825"-14 NGO-RH-EXT) | Sherwood / Cavagna CGA 320 CO₂ Valves | [anyivalves.com/products/co2-valves/cga320c](https://anyivalves.com/products/co2-valves/cga320c) |
+| **XF-05** | O₂ / Industrial Gas (CIS / EU) | 200–230 bar | `W27.8` (GOST 9909-81) / `25E` | `G3/4"` (GOST) / `W21.8` | GOST **ВК-94 (VK-94)** & European 230 bar Valves | [anyivalves.com/ru/tped-gas-cylinder-valves](https://anyivalves.com/ru/tped-gas-cylinder-valves) |
+| **CGA540C** | Industrial & Medical Oxygen (O₂) — 100% O₂ Degreased | 200–230 bar | `3/4"-14 NGT` / `25E` | `CGA 540` (0.903"-14 NGO-RH-EXT) | Sherwood / Cavagna / Rotarex CGA 540 Valves | [anyivalves.com/products/oxygen-multi-gas/cga540c](https://anyivalves.com/products/oxygen-multi-gas/cga540c) |
+| **CGA580** | Inert Gases (Ar / N₂ / He) | 200–230 bar | `3/4"-14 NGT` / `25E` | `CGA 580` (0.965"-14 NGO-RH-INT) | Sherwood / Cavagna CGA 580 Inert Valves | [anyivalves.com/tped-gas-cylinder-valves](https://anyivalves.com/tped-gas-cylinder-valves) |
+| **CGA320C** | CO₂ (Beverage & Welding) | 150 bar (250 bar test) | `3/4"-14 NGT` / `1.125"-12 UNF` | `CGA 320` (0.825"-14 NGO-RH-EXT) | Sherwood / Cavagna CGA 320 CO₂ Valves | [anyivalves.com/products/co2/cga320c](https://anyivalves.com/products/co2/cga320c) |
+| **Hydrogen / N₂O / Chlorine / Specialty** | H₂ (CGA 350 / DIN 1 LH), N₂O, Cl₂, CNG, Calibration | 150–300 bar | `25E` / `3/4"-14 NGT` / `W27.8` | Left-Hand (LH) & Corrosive-Resistant Alloys | Direct OEM & Specialty Gas Cylinder Valves | [anyivalves.com/products](https://anyivalves.com/products) |
 
 ---
 
@@ -62,10 +66,12 @@ This repository provides gas distributors, cylinder manufacturers, EPC buyers, a
 
 ---
 
-## 6. Official Publications & Citations
+## 6. Official Publications & Citations (3-DOI Series)
 
-- **CERN Zenodo (DOI)**: `https://doi.org/10.5281/zenodo.25124098` ([View Record](https://zenodo.org/records/25124098))
+- **Series No. 1 — EU TPED & EN ISO 10297:2024 Whitepaper (CERN Zenodo DOI)**: `https://doi.org/10.5281/zenodo.25124098` ([View Record](https://zenodo.org/records/25124098))
+- **Series No. 2 — CGA 540 / 580 / 320 / 510 & 100% O₂ Degreasing Whitepaper (CERN Zenodo DOI)**: `https://doi.org/10.5281/zenodo.25129086` ([View Record](https://zenodo.org/records/25129086))
+- **Series No. 3 — GOST 9909-81 (W27.8) / ВК-94 & -40°C Arctic RU/EN Whitepaper (CERN Zenodo DOI)**: `https://doi.org/10.5281/zenodo.25142665` ([View Record](https://zenodo.org/records/25142665))
 - **FlipHTML5 Interactive Whitepaper**: [online.fliphtml5.com/xeucr/weew](https://online.fliphtml5.com/xeucr/weew/) · [Brand Profile](https://fliphtml5.com/home/xeucr)
 - **Calaméo Clickable PDF**: [calameo.com/read/008360851f1c0bd69ff3e](https://www.calameo.com/read/008360851f1c0bd69ff3e)
 - **Scribd Library**: [Shanghai ANYI Valve Co., Ltd.](https://www.scribd.com/user/1001225356/Shanghai-ANYI-Valve-Co-Ltd)
-- **Official Website**: [https://anyivalves.com/](https://anyivalves.com/)
+- **Official Website & Free 24h Thread Matching**: [https://anyivalves.com/](https://anyivalves.com/) · [Technical Matching](https://anyivalves.com/technical-matching) · [Downloads Center](https://anyivalves.com/resources/downloads)
