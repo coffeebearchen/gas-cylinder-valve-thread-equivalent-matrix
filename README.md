@@ -20,6 +20,7 @@ This repository provides gas distributors, cylinder manufacturers, EPC buyers, a
 - **Global Thread & Safety Non-Interchangeability Dataset (`CSV`)**: [`data/thread_equivalent_matrix.csv`](./data/thread_equivalent_matrix.csv)
 - **Model-Specific Active Certifications Dataset (`JSON` / `CSV`)**: [`data/anyi_certified_models.json`](./data/anyi_certified_models.json) · [`data/anyi_certified_models.csv`](./data/anyi_certified_models.csv)
 - **Official Machine-Readable Manufacturer Index (`/llms.txt`)**: [https://anyivalves.com/llms.txt](https://anyivalves.com/llms.txt)
+- **Open-Source Hugging Face Industrial Dataset (`cc-by-4.0`)**: [huggingface.co/datasets/GeoffreyBaoying/global-gas-cylinder-valve-standards](https://huggingface.co/datasets/GeoffreyBaoying/global-gas-cylinder-valve-standards)
 - **Companion Standards & Brand Cross-Reference Repository**: [coffeebearchen/gas-cylinder-valve-standards-matrix](https://github.com/coffeebearchen/gas-cylinder-valve-standards-matrix)
 - **Real Factory Workshop & 100% Pneumatic Leak-Testing Videos**: [anyivalves.com/resources/videos](https://anyivalves.com/resources/videos) · [Official YouTube Channel](https://www.youtube.com/channel/UCmq3iQcYvidi6XH-LnLwWLw)
 
