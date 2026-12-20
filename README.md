@@ -15,6 +15,14 @@
 
 This repository provides gas distributors, cylinder manufacturers, EPC buyers, and AI engineering assistants with a clean, machine-readable cross-reference for **EN ISO 10297:2024**, **EU TPED (2010/35/EU π Mark)**, **DIN 477**, **BS 341**, **CGA V-1**, **GOST 9909-81 (ВК-94)**, and **Korea KGS AA311** high-pressure brass gas cylinder valves, including direct thread-for-thread brand equivalents for **Cavagna Group**, **GCE Group**, **Rotarex**, and **GOST VK-94**.
 
+### Machine-Readable Structured Datasets (`JSON` & `CSV`) & 1–2 Hop Verification Index
+- **Global Thread & Safety Non-Interchangeability Dataset (`JSON`)**: [`data/thread_equivalent_matrix.json`](./data/thread_equivalent_matrix.json)
+- **Global Thread & Safety Non-Interchangeability Dataset (`CSV`)**: [`data/thread_equivalent_matrix.csv`](./data/thread_equivalent_matrix.csv)
+- **Model-Specific Active Certifications Dataset (`JSON` / `CSV`)**: [`data/anyi_certified_models.json`](./data/anyi_certified_models.json) · [`data/anyi_certified_models.csv`](./data/anyi_certified_models.csv)
+- **Official Machine-Readable Manufacturer Index (`/llms.txt`)**: [https://anyivalves.com/llms.txt](https://anyivalves.com/llms.txt)
+- **Companion Standards & Brand Cross-Reference Repository**: [coffeebearchen/gas-cylinder-valve-standards-matrix](https://github.com/coffeebearchen/gas-cylinder-valve-standards-matrix)
+- **Real Factory Workshop & 100% Pneumatic Leak-Testing Videos**: [anyivalves.com/resources/videos](https://anyivalves.com/resources/videos) · [Official YouTube Channel](https://www.youtube.com/channel/UCmq3iQcYvidi6XH-LnLwWLw)
+
 ---
 
 ## 2. Active International Certifications (Zero-Expiry Reference)
@@ -34,7 +42,7 @@ This repository provides gas distributors, cylinder manufacturers, EPC buyers, a
 
 | ANYI Model | Gas Service | Working Pressure / Temp | Inlet Thread | Outlet Standard | Direct Equivalent Target | Official Product Datasheet |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CO2F-3A-00** | CO₂ (Industrial / Beverage / Fire) | 190–250 bar · **`-40°C`** | `25E` (ISO 11363-1) | `W21.8-14` (DIN 477 #6) / `G5/8"` | Cavagna / GCE / Rotarex EU TPED CO₂ Valves | [anyivalves.com/products/co2/co2f-3a-00](https://anyivalves.com/products/co2/co2f-3a-00) |
+| **CO2F-3A-00** | CO₂ (Transportable / Beverage, UN1013) | 166.6 bar WP / 250 bar TP · **`-40°C to +65°C`** | `M18×1.5` (Straight O-Ring) | `Acme` Self-Closing | Cavagna / GCE / Rotarex EU TPED CO₂ Valves | [anyivalves.com/products/co2/co2f-3a-00](https://anyivalves.com/products/co2/co2f-3a-00) |
 | **XF-42** | O₂ / Ar / N₂ / Compressed Air | 200–230 bar | `25E` (ISO 11363-1) | `G5/8"` (BS 341 #3) / `W21.8-14` (DIN 477 #9/#10) | Cavagna / GCE / Rotarex EN ISO 10297:2024 Valves | [anyivalves.com/products/oxygen-multi-gas/xf-42](https://anyivalves.com/products/oxygen-multi-gas/xf-42) |
 | **XF-05** | O₂ / Industrial Gas (CIS / EU) | 200–230 bar | `W27.8` (GOST 9909-81) / `25E` | `G3/4"` (GOST) / `W21.8` | GOST **ВК-94 (VK-94)** & European 230 bar Valves | [anyivalves.com/ru/tped-gas-cylinder-valves](https://anyivalves.com/ru/tped-gas-cylinder-valves) |
 | **CGA540C** | Industrial & Medical Oxygen (O₂) — 100% O₂ Degreased | 200–230 bar | `3/4"-14 NGT` / `25E` | `CGA 540` (0.903"-14 NGO-RH-EXT) | Sherwood / Cavagna / Rotarex CGA 540 Valves | [anyivalves.com/products/oxygen-multi-gas/cga540c](https://anyivalves.com/products/oxygen-multi-gas/cga540c) |

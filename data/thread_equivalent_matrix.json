@@ -1,0 +1,156 @@
+[
+  {
+    "connection_role": "Cylinder Neck Inlet",
+    "designation": "25E (ISO 11363-1 / EN 629-1)",
+    "standard_region": "Europe / Global ISO",
+    "nominal_diameter_pitch": "25.8 mm major dia, 14 TPI Whitworth 55 deg, 3:25 taper",
+    "seal_method": "PTFE tape / anaerobic sealant on tapered thread",
+    "primary_gases": "O2, N2, Ar, He, CO2, H2, Air, Medical & Industrial Gases",
+    "interchangeability_warning": "NOT interchangeable with PZ27.8 (GB 8335) or W27.8 (GOST 9909-81) — mismatched taper causes cylinder neck failure.",
+    "anyi_representative_models": "XF-42, XF-05, CO2-A",
+    "anyi_reference_url": "https://anyivalves.com/resources/insights/cylinder-inlet-neck-thread-guide-25e-pz27-8-w27-8-ngt-m18x1-5"
+  },
+  {
+    "connection_role": "Cylinder Neck Inlet",
+    "designation": "PZ27.8 (GB 8335)",
+    "standard_region": "China / Southeast Asia / Developing Markets",
+    "nominal_diameter_pitch": "27.8 mm reference dia, 14 TPI, 3:25 taper",
+    "seal_method": "PTFE tape on tapered thread",
+    "primary_gases": "O2, N2, Ar, CO2, H2, Industrial Gases",
+    "interchangeability_warning": "Distinct gauge plane from 25E and W27.8; always verify cylinder neck stamp before assembly.",
+    "anyi_representative_models": "QF-2G1, QF-2C, QF-6A, QF-2A",
+    "anyi_reference_url": "https://anyivalves.com/products/oxygen-multi-gas/qf-2g1"
+  },
+  {
+    "connection_role": "Cylinder Neck Inlet",
+    "designation": "W27.8 (GOST 9909-81)",
+    "standard_region": "Russia / CIS / EAEU",
+    "nominal_diameter_pitch": "W27.8 conical thread, 14 TPI Whitworth profile, 3:25 taper",
+    "seal_method": "PTFE / FUM tape on conical thread",
+    "primary_gases": "O2, Ar, N2, CO2 (40L GOST seamless steel cylinders)",
+    "interchangeability_warning": "Dedicated GOST 9909-81 gauge standard for VK-94 equivalent service; do not force 25E into W27.8 cylinders.",
+    "anyi_representative_models": "XF-05 (W27.8 custom option), VK-94 equivalent configurations",
+    "anyi_reference_url": "https://anyivalves.com/ru/tped-gas-cylinder-valves"
+  },
+  {
+    "connection_role": "Cylinder Neck Inlet",
+    "designation": "3/4-14 NGT (CGA V-1)",
+    "standard_region": "North America / Latin America",
+    "nominal_diameter_pitch": "3/4 inch National Gas Taper, 14 TPI",
+    "seal_method": "PTFE tape on NGT tapered thread",
+    "primary_gases": "O2, N2, Ar, He, CO2, H2 (DOT steel cylinders)",
+    "interchangeability_warning": "For steel cylinders only; never install NGT tapered threads into straight-thread aluminum cylinders.",
+    "anyi_representative_models": "CGA540, CGA580M, CGA320, CGA-350",
+    "anyi_reference_url": "https://anyivalves.com/resources/insights/aluminum-vs-steel-cylinder-valve-threads-unf-o-ring-vs-ngt-25e"
+  },
+  {
+    "connection_role": "Cylinder Neck Inlet",
+    "designation": "3/4-16 UNF-2A / 1.125-12 UNF-2A",
+    "standard_region": "North America / Global Aluminum Cylinders",
+    "nominal_diameter_pitch": "Straight UNF thread with O-ring boss",
+    "seal_method": "Elastomer O-ring (EPDM / Viton / PTFE-compatible)",
+    "primary_gases": "Medical O2, Beverage CO2, Specialty Calibration Gases",
+    "interchangeability_warning": "Straight O-ring thread for aluminum cylinders; zero thread tape permitted.",
+    "anyi_representative_models": "CGA870, CGA320A, KR QF-35C",
+    "anyi_reference_url": "https://anyivalves.com/products/co2/cga320a"
+  },
+  {
+    "connection_role": "Cylinder Neck Inlet",
+    "designation": "M18x1.5 Straight O-Ring",
+    "standard_region": "Europe / Compact Beverage & Soda CO2 Cylinders",
+    "nominal_diameter_pitch": "Metric M18 x 1.5 mm pitch parallel thread",
+    "seal_method": "Low-temperature O-ring (-40C to +65C)",
+    "primary_gases": "Beverage & Transportable CO2 (UN1013)",
+    "interchangeability_warning": "Match exact O-ring groove geometry to cylinder neck chamfer.",
+    "anyi_representative_models": "CO2F-3A-00 (TUV TPED pi 0035)",
+    "anyi_reference_url": "https://anyivalves.com/products/co2/co2f-3a-00"
+  },
+  {
+    "connection_role": "Valve Gas Outlet",
+    "designation": "CGA 540",
+    "standard_region": "USA / Canada / Latin America",
+    "nominal_diameter_pitch": "0.903-14 NGO-RH-EXT (Right-Hand External)",
+    "seal_method": "Bullet-nose metal-to-metal nipple",
+    "primary_gases": "Oxygen (O2) up to 3000 psig / 200+ bar",
+    "interchangeability_warning": "Dedicated oxygen outlet; oxygen-clean degreasing mandatory.",
+    "anyi_representative_models": "CGA540, CGA540A, CGA540C",
+    "anyi_reference_url": "https://anyivalves.com/products/oxygen-multi-gas/cga540"
+  },
+  {
+    "connection_role": "Valve Gas Outlet",
+    "designation": "CGA 580",
+    "standard_region": "USA / Canada / Latin America",
+    "nominal_diameter_pitch": "0.965-14 NGO-RH-INT (Right-Hand Internal Female)",
+    "seal_method": "Bullet-nose internal seat",
+    "primary_gases": "Inert Gases: Nitrogen (N2), Argon (Ar), Helium (He)",
+    "interchangeability_warning": "Internal female thread — physically blocks connection to CGA 540 oxygen or CGA 320 CO2 regulators.",
+    "anyi_representative_models": "CGA-580A, CGA580M, CGA580H2",
+    "anyi_reference_url": "https://anyivalves.com/resources/insights/cga-580-vs-cga-320-vs-din-477-vs-25e-cylinder-valve-thread-guide"
+  },
+  {
+    "connection_role": "Valve Gas Outlet",
+    "designation": "CGA 320",
+    "standard_region": "USA / Canada / Latin America / Beverage Global",
+    "nominal_diameter_pitch": "0.825-14 NGO-RH-EXT (Flat Face External)",
+    "seal_method": "Flat face washer / fiber or polymeric gasket",
+    "primary_gases": "Carbon Dioxide (CO2)",
+    "interchangeability_warning": "Requires flat face washer; never mate with bullet-nose DIN 477 without proper adapter/washer.",
+    "anyi_representative_models": "CGA320, CGA320A, CGA320C",
+    "anyi_reference_url": "https://anyivalves.com/products/co2/cga320"
+  },
+  {
+    "connection_role": "Valve Gas Outlet",
+    "designation": "CGA 350",
+    "standard_region": "USA / Canada / Latin America / Global H2",
+    "nominal_diameter_pitch": "0.825-14 NGO-LH-EXT (Left-Hand External)",
+    "seal_method": " hemispherical bullet-nose metal/soft-tip seal",
+    "primary_gases": "Hydrogen (H2), Flammable Specialty Gases",
+    "interchangeability_warning": "Left-hand thread notched nut; requires 100% helium/dry pneumatic leak verification.",
+    "anyi_representative_models": "CGA-350, CGA350A, CGA350B1",
+    "anyi_reference_url": "https://anyivalves.com/resources/insights/hydrogen-cylinder-valve-guide-cga-350-vs-din-477-w21-8-lh"
+  },
+  {
+    "connection_role": "Valve Gas Outlet",
+    "designation": "CGA 870 / CGA 910 (Pin-Index Yoke)",
+    "standard_region": "Americas / Global Medical",
+    "nominal_diameter_pitch": "Pin-Index Safety System (PISS) post-type yoke",
+    "seal_method": "Bodok washer + gas-specific alignment pins (O2=Pins 2-5; N2O=Pins 3-5)",
+    "primary_gases": "Medical Oxygen (CGA 870), Nitrous Oxide N2O (CGA 910)",
+    "interchangeability_warning": "Pin positions prevent wrong-gas administration in anesthesia & medical service.",
+    "anyi_representative_models": "CGA870, CGA-910",
+    "anyi_reference_url": "https://anyivalves.com/products/n2o/cga-910"
+  },
+  {
+    "connection_role": "Valve Gas Outlet",
+    "designation": "W21.8 x 1/14 (DIN 477 No. 6 / No. 1 LH)",
+    "standard_region": "Europe / Middle East / Asia",
+    "nominal_diameter_pitch": "21.8 mm major dia, 14 TPI Whitworth (RH for CO2/Ar/O2 regional; LH No.1 for H2)",
+    "seal_method": " Elastomer / nylon gasket or bullnose seat per DIN 477",
+    "primary_gases": "CO2, Argon, Nitrogen, Oxygen (regional), Hydrogen (LH No.1)",
+    "interchangeability_warning": "Close in diameter to CGA 320 (20.95 mm vs 21.8 mm) — NEVER cross-thread CGA 320 nuts onto W21.8.",
+    "anyi_representative_models": "XF-05, QF-2A, QF-30A",
+    "anyi_reference_url": "https://anyivalves.com/products/oxygen-multi-gas/xf-05"
+  },
+  {
+    "connection_role": "Valve Gas Outlet",
+    "designation": "G5/8\" (ISO 228 / BS 341 / GB)",
+    "standard_region": "UK / Commonwealth / Middle East / China / SEA",
+    "nominal_diameter_pitch": "BSPP 5/8-14 parallel thread (Female Bullnose or Male)",
+    "seal_method": "Bullnose conical metal/O-ring seat",
+    "primary_gases": "O2, N2, Ar, He, Chlorine (BS 341), Industrial Gases",
+    "interchangeability_warning": "Confirm female internal vs male external bullnose variant before ordering.",
+    "anyi_representative_models": "XF-42 (BV EN ISO 10297:2024), QF-2G1, QF-10",
+    "anyi_reference_url": "https://anyivalves.com/products/oxygen-multi-gas/xf-42"
+  },
+  {
+    "connection_role": "Valve Gas Outlet",
+    "designation": "G3/4\" (GOST 6357 / VK-94 Standard)",
+    "standard_region": "Russia / CIS",
+    "nominal_diameter_pitch": "BSPP 3/4-14 parallel external thread",
+    "seal_method": "End-face fiber/polymeric gasket",
+    "primary_gases": "Oxygen, Argon, Nitrogen, CO2 (GOST cylinders)",
+    "interchangeability_warning": "Standard Russian regulator connection paired with W27.8 neck inlet.",
+    "anyi_representative_models": "VK-94 equivalent series",
+    "anyi_reference_url": "https://anyivalves.com/ru/tped-gas-cylinder-valves"
+  }
+]
